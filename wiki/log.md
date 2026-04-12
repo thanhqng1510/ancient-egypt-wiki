@@ -8,6 +8,21 @@ date_created: 2025-04-12
 
 Chronological record of all wiki activity.
 
+## [2025-04-12] lint | Wiki Health Check
+- Created comprehensive lint report: [[lint-report]]
+- **Statistics:**
+  - Total pages: 24
+  - Total links: 331 occurrences
+  - Broken links: 32
+  - Missing pages: 32
+  - Orphan pages: 4 (acceptable: overview, log, 2 source summaries)
+  - Contradictions: 0
+- **High Priority Missing:**
+  - Periods: predynastic, early-dynastic, old-kingdom, ptolemaic
+  - Redirects needed: narmer→narmer-i, khufu→khufu-iv, akhenaten→akhenaten-xviii, etc.
+  - Key concepts: nekhbet, wadjet, ra, memphis, thebes
+- **Recommendations:** Create 4 period pages + redirects + key deity/city pages
+
 ## [2025-04-12] ingest | Upper Egypt and Lower Egypt Articles
 - Ingested Wikipedia articles on geographical regions
 - **Source summaries created:**

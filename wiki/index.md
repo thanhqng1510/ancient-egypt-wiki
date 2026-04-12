@@ -82,5 +82,8 @@ Master catalog of all pages in the knowledge base.
 - [[upper-egypt-wikipedia]] - Upper Egypt geographical overview (Wikipedia)
 - [[lower-egypt-wikipedia]] - Lower Egypt geographical overview (Wikipedia)
 
+## Wiki Maintenance
+- [[lint-report]] - Wiki health check and recommendations
+
 ## Answers & Analysis
 *To be populated as queries are answered*
