@@ -8,6 +8,23 @@ date_created: 2025-04-12
 
 Chronological record of all wiki activity.
 
+## [2025-04-12] ingest | Upper Egypt and Lower Egypt Articles
+- Ingested Wikipedia articles on geographical regions
+- **Source summaries created:**
+  - [[upper-egypt-wikipedia]] - Southern Nile Valley overview
+  - [[lower-egypt-wikipedia]] - Northern Delta overview
+- **Concept pages created:**
+  - [[upper-egypt]] - The "Land of Reeds" (tꜣ šmꜣw)
+  - [[lower-egypt]] - The northern kingdom (mḥw)
+- **Updated:** [[narmer-i]] with detailed unification narrative
+  - Added Two Lands context (White Crown vs Red Crown)
+  - Added predynastic kings of Lower Egypt from Palermo Stone
+  - Added Narmer Palette details and symbolism
+  - Connected to Nekhbet and Wadjet patron goddesses
+- **New cross-references:** Memphis, Two Ladies, Hedjet, Deshret
+- Updated [[index]] with new entries
+- Total new pages: 4 (2 sources, 2 concepts)
+
 ## [2025-04-12] create | New Kingdom Period Page
 - Created comprehensive [[new-kingdom]] period page
 - Covers 18th-20th Dynasties (c. 1550-1077 BCE)
