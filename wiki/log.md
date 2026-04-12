@@ -8,6 +8,13 @@ date_created: 2025-04-12
 
 Chronological record of all wiki activity.
 
+## [2025-04-12] create | New Kingdom Period Page
+- Created comprehensive [[new-kingdom]] period page
+- Covers 18th-20th Dynasties (c. 1550-1077 BCE)
+- Details imperial expansion, key pharaohs, religious developments
+- Connected to existing pharaoh pages: Amenhotep III, Akhenaten, Tutankhamun
+- Linked to sites: Valley of Kings, Karnak, Amarna
+
 ## [2025-04-12] ingest | Foundational Library Guide
 - Ingested comprehensive Egyptology bibliography from `raw/articles/`
 - Created source summary: [[foundational-library-guide]]
