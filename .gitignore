@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/plugins/*/data.json
+.obsidian/cache
+.trash/
+
+# Raw sources (keep structure, ignore large files)
+raw/**/*.pdf
+raw/**/*.epub
+raw/**/*.mobi
+raw/**/*.doc
+raw/**/*.docx
+raw/**/large-*
+
+# But keep markdown sources tracked
+!raw/**/*.md
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+.cache/
+
+# Node/npm (if tools added later)
+node_modules/
+package-lock.json
+
+# Python (if tools added later)
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Build artifacts
+build/
+dist/
