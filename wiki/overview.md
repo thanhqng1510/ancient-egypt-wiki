@@ -12,8 +12,8 @@ This wiki is a compounding knowledge base for researching Ancient Egyptian civil
 ## Current State
 
 **Wiki initialized:** April 12, 2025  
-**Sources ingested:** 0  
-**Pages:** 3 (index, log, overview)
+**Sources ingested:** 1  
+**Pages:** 18 (index, log, overview, 15 content pages)
 
 ## Research Focus Areas
 
@@ -23,10 +23,26 @@ Egyptian history spans approximately 3,000 years, traditionally divided into:
 - [[old-kingdom|Old Kingdom]] - Pyramid Age and centralization
 - [[middle-kingdom|Middle Kingdom]] - Classical period of literature and art
 - [[new-kingdom|New Kingdom]] - Empire and imperial expansion
+- [[amarna-period|Amarna Period]] - Akhenaten's religious revolution
 - [[ptolemaic|Ptolemaic Period]] - Hellenistic rule ending with Cleopatra
 
-### Key Research Questions
-*To be developed as sources are ingested*
+### Key Pharaohs
+- [[narmer-i]] - Unifier of the Two Lands
+- [[khufu-iv]] - Builder of the Great Pyramid
+- [[akhenaten-xviii]] - Religious revolutionary
+- [[tutankhamun-xviii]] - Boy king of the intact tomb
+- [[cleopatra-vii-ptolemaic]] - Last pharaoh
+
+### Current Knowledge Base
+**Sources:**
+- [[foundational-library-guide|A Foundational Library for the Study of Ancient Egypt]] - Comprehensive bibliography covering history, religion, monuments, and culture
+
+**Key Topics Covered:**
+- Major pharaohs across all periods
+- The Amarna religious revolution
+- Pyramids and monumental architecture
+- Funerary beliefs and the Book of the Dead
+- Major archaeological sites (Giza, Karnak, Valley of the Kings, Amarna)
 
 ## How to Use This Wiki
 
@@ -37,7 +53,7 @@ Egyptian history spans approximately 3,000 years, traditionally divided into:
 
 ## Next Steps
 
-To begin building this knowledge base:
-1. Add your first source to `raw/articles/`, `raw/papers/`, or `raw/books/`
-2. Tell me to ingest it
-3. I'll create summary pages, update entity files, and integrate the knowledge
+- Add more source documents to deepen specific topics
+- Query existing knowledge to test connections
+- Explore the graph view to see emerging patterns
+- Continue building out period and culture pages

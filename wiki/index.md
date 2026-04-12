@@ -17,18 +17,32 @@ Master catalog of all pages in the knowledge base.
 - [[middle-kingdom]] - Reunification and expansion (2055-1650 BCE)
 - [[second-intermediate]] - Hyksos period (1650-1550 BCE)
 - [[new-kingdom]] - Imperial Egypt (1550-1077 BCE)
+- [[amarna-period]] - Akhenaten's religious revolution (1353-1336 BCE)
 - [[third-intermediate]] - Libyan and Nubian rule (1069-664 BCE)
 - [[late-period]] - Persian conquest to Alexander (664-332 BCE)
 - [[ptolemaic]] - Greek rule and Cleopatra (332-30 BCE)
 
 ## Pharaohs
-*To be populated as sources are ingested*
+### Early Dynastic / Old Kingdom
+- [[narmer-i]] - First pharaoh, unifier of the Two Lands (Dynasty I)
+- [[khufu-iv]] - Builder of the Great Pyramid (Dynasty IV)
+
+### New Kingdom
+- [[amenhotep-iii-xviii]] - Era of wealth and artistic splendor (Dynasty XVIII)
+- [[akhenaten-xviii]] - The "heretic king," religious revolutionary (Dynasty XVIII)
+- [[nefertiti-xviii]] - Great Royal Wife of Akhenaten (Dynasty XVIII)
+- [[tutankhamun-xviii]] - Boy king, intact tomb discovery (Dynasty XVIII)
+
+### Late / Ptolemaic
+- [[cleopatra-vii-ptolemaic]] - Last pharaoh, Roman conquest (Ptolemaic Dynasty)
 
 ## Religion & Mythology
 - [[gods-overview]] - Pantheon and divine hierarchy
+- [[aten]] - Sun-disk deity promoted by Akhenaten
 - [[creation-myths]] - Cosmogonies from different cult centers
 - [[afterlife]] - Beliefs about death and the beyond
 - [[funerary-texts]] - Pyramid Texts, Coffin Texts, Book of the Dead
+- [[book-of-the-dead]] - Collection of afterlife spells and guidance
 - [[temple-rituals]] - Daily temple practices and festivals
 
 ## Architecture
@@ -47,6 +61,7 @@ Master catalog of all pages in the knowledge base.
 
 ## Archaeological Sites
 - [[giza]] - Pyramids and Sphinx complex
+- [[amarna]] - Akhenaten's capital city
 - [[valley-of-kings]] - Royal necropolis
 - [[karnak]] - Great temple complex at Thebes
 - [[luxor]] - Temple of Amun and festivals
@@ -58,10 +73,10 @@ Master catalog of all pages in the knowledge base.
 - [[chronology]] - Dating systems and debates
 - [[mummification]] - Preservation techniques and meanings
 - [[kingship]] - Ideology of pharaonic power
-- [[maat]] - Concept of cosmic order
+- [[maat]] - Concept of cosmic order and justice
 
 ## Sources
-*To be populated as sources are ingested*
+- [[foundational-library-guide]] - A Foundational Library for the Study of Ancient Egypt (bibliography)
 
 ## Answers & Analysis
 *To be populated as queries are answered*
