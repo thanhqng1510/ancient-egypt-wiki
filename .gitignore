@@ -4,10 +4,7 @@
 .LSOverride
 
 # Obsidian
-.obsidian/workspace.json
-.obsidian/workspace-mobile.json
-.obsidian/plugins/*/data.json
-.obsidian/cache
+.obsidian/
 .trash/
 
 # Raw sources (keep structure, ignore large files)
