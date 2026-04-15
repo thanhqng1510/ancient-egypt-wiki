@@ -1,0 +1,24 @@
+{
+  "name": "ancient-egypt-wiki",
+  "version": "1.0.0",
+  "description": "A personal knowledge base for researching Ancient Egyptian civilization, built using the [LLM Wiki](https://github.com/charlesrwest/llm-wiki) pattern.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/thanhqng1510/ancient-egypt-wiki.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/thanhqng1510/ancient-egypt-wiki/issues"
+  },
+  "homepage": "https://github.com/thanhqng1510/ancient-egypt-wiki#readme",
+  "dependencies": {
+    "epub2md": "^1.6.2"
+  }
+}

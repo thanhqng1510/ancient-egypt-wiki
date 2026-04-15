@@ -35,7 +35,6 @@ raw/**/large-*
 
 # Node/npm (if tools added later)
 node_modules/
-package-lock.json
 
 # Python (if tools added later)
 __pycache__/
